@@ -1,0 +1,46 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "fd3c6940-1d8b-4521-b938-33cad66a6edc",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "fd3c6940-1d8b-4521-b938-33cad66a6edc@6c48a",
+      "displayName": "skaterMaleA",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "imageUuidOrDatabaseUri": "fd3c6940-1d8b-4521-b938-33cad66a6edc",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "nearest",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "texture",
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false,
+    "redirect": "fd3c6940-1d8b-4521-b938-33cad66a6edc@6c48a",
+    "compressSettings": {
+      "useCompressTexture": true,
+      "presetId": "c246jw5KBFoYUW0amQM7/9"
+    }
+  }
+}

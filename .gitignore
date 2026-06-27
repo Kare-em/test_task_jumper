@@ -1,0 +1,27 @@
+
+#///////////////////////////
+# Cocos Creator 3D Project
+#///////////////////////////
+library/
+temp/
+local/
+native
+#//////////////////////////
+# NPM
+#//////////////////////////
+node_modules/
+
+#//////////////////////////
+# VSCode
+#//////////////////////////
+.vscode/
+
+#//////////////////////////
+# WebStorm
+#//////////////////////////
+.idea/
+profiles/v2/packages/builder.json
+profiles/v2/packages/preview.json
+profiles/v2/packages/scene.json
+profiles/v2/packages/reference-image.json
+/profiles
